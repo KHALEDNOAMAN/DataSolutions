@@ -17,4 +17,4 @@ services:
     volumes:
       - ./data:/app/data
       - ./outputs:/app/outputs
-    command: ["python", "-m", "pytest", "-v"]
+    command: ["python", "-m", "pytest", "-v", "-p", "no:cacheprovider"]
