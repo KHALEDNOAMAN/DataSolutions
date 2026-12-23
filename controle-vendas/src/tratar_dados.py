@@ -1,15 +1,8 @@
 
-from pathlib import Path
 import pandas as pd
 
 from importar_dados import importar_dados
-
-
-# Caminhos do projeto
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-ARQUIVO_TRATADO = BASE_DIR / "data" / "vendas_tratadas.csv"
-ARQUIVO_PENDENTE = BASE_DIR / "outputs" / "registros_pendentes.csv"
+from configuracoes import ARQUIVO_TRATADO, ARQUIVO_PENDENTE
 
 
 def identificar_pendencias(df):

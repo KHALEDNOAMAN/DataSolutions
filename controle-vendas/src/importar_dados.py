@@ -1,11 +1,9 @@
-
-from pathlib import Path
 import pandas as pd
 
+from configuracoes import ARQUIVO_DADOS
 
-# Caminhos do projeto
-BASE_DIR = Path(__file__).resolve().parent.parent
-ARQUIVO_DADOS = BASE_DIR / "data" / "vendas_brutas.csv"
+# Mantém a constante disponível para compatibilidade com os testes.
+# O caminho agora vem do módulo central de configurações.
 
 
 def importar_dados():

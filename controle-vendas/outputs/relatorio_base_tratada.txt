@@ -6,7 +6,7 @@ RELATÓRIO DE VALIDAÇÃO DA BASE TRATADA
 1. IDENTIFICAÇÃO
 ------------------------------------------------------------
 Arquivo: vendas_tratadas.csv
-Data da validação: 27/11/2026 21:49:05
+Data da validação: 05/12/2026 16:34:20
 
 2. DIMENSÕES
 ------------------------------------------------------------

@@ -1,0 +1,577 @@
+2026-12-05 12:50:04 | DEBUG | datasolutions.pipeline | Teste de mensagem DEBUG
+2026-12-05 12:50:04 | INFO | datasolutions.pipeline | Teste de mensagem INFO
+2026-12-05 12:50:04 | WARNING | datasolutions.pipeline | Teste de mensagem WARNING
+2026-12-05 12:50:04 | ERROR | datasolutions.pipeline | Teste de mensagem ERROR
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-05 13:01:42 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-05 13:01:42 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-05 13:01:42 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-05 13:01:42 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-05 13:01:42 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.022 segundos
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.009 segundos
+2026-12-05 13:01:42 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.005 segundos
+2026-12-05 13:01:42 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-05 13:01:42 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.005 segundos
+2026-12-05 13:20:38 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 13
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.046 segundos
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.024 segundos
+2026-12-05 13:20:38 | DEBUG | datasolutions.pipeline | Registros válidos: 7 | Registros pendentes: 6
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.009 segundos
+2026-12-05 13:20:38 | DEBUG | datasolutions.pipeline | Registros avaliados: 7 | Aprovados: 7
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-05 13:20:38 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 13 | Válidos: 7 | Pendentes: 6
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | ============================================================
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.004 segundos
+2026-12-05 16:34:20 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 13
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.052 segundos
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.029 segundos
+2026-12-05 16:34:20 | DEBUG | datasolutions.pipeline | Registros válidos: 7 | Registros pendentes: 6
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.011 segundos
+2026-12-05 16:34:20 | DEBUG | datasolutions.pipeline | Registros avaliados: 7 | Aprovados: 7
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.001 segundos
+2026-12-05 16:34:20 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 13 | Válidos: 7 | Pendentes: 6
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:34:44 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:34:44 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:34:44 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:34:44 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:34:44 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:34:45 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.055 segundos
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.027 segundos
+2026-12-23 18:34:45 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.018 segundos
+2026-12-23 18:34:45 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.001 segundos
+2026-12-23 18:34:45 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:39:57 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:39:57 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:39:57 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:39:57 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:39:57 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.027 segundos
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.016 segundos
+2026-12-23 18:39:57 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.006 segundos
+2026-12-23 18:39:57 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 18:39:57 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:43:03 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:43:03 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:43:03 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:43:03 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:43:03 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.023 segundos
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.012 segundos
+2026-12-23 18:43:03 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.006 segundos
+2026-12-23 18:43:03 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 18:43:03 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:46:23 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:46:23 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:46:23 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:46:23 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:46:23 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.021 segundos
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.011 segundos
+2026-12-23 18:46:23 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.010 segundos
+2026-12-23 18:46:23 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 18:46:23 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:49:48 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:49:48 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:49:48 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:49:48 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:49:48 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.029 segundos
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.013 segundos
+2026-12-23 18:49:48 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.007 segundos
+2026-12-23 18:49:48 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 18:49:48 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:52:54 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:52:54 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:52:54 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:52:54 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 101, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 48, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 18:52:54 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.032 segundos
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.010 segundos
+2026-12-23 18:52:54 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.011 segundos
+2026-12-23 18:52:54 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 18:52:54 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 19:03:22 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 19:03:22 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 19:03:22 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 19:03:22 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 19:03:22 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.049 segundos
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.017 segundos
+2026-12-23 19:03:22 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.010 segundos
+2026-12-23 19:03:22 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 19:03:22 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 22:43:03 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 22:43:03 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/app/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/app/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/app/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 22:43:03 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 22:43:03 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/app/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/app/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/app/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 22:43:03 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.031 segundos
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.016 segundos
+2026-12-23 22:43:03 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.010 segundos
+2026-12-23 22:43:03 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 22:43:03 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 19:51:22 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 19:51:22 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 19:51:22 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 19:51:22 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/home/vitoka/Área de trabalho/TI/DataSolutions/controle-vendas/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 19:51:22 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.026 segundos
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.013 segundos
+2026-12-23 19:51:22 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.007 segundos
+2026-12-23 19:51:22 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.001 segundos
+2026-12-23 19:51:22 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 22:53:39 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 22:53:39 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha simulada na importação
+Traceback (most recent call last):
+  File "/app/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/app/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/app/tests/test_falhas.py", line 18, in simular_falha
+    raise RuntimeError("Falha simulada na importação")
+RuntimeError: Falha simulada na importação
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 22:53:39 | ERROR | datasolutions.pipeline | Falha na etapa: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 22:53:39 | ERROR | datasolutions.pipeline | Exceção durante 1/5 - Importação dos dados: Falha para testar preservação
+Traceback (most recent call last):
+  File "/app/src/executar_pipeline.py", line 90, in executar_pipeline
+    df_original = executar_etapa(
+                  ^^^^^^^^^^^^^^^
+  File "/app/src/executar_pipeline.py", line 37, in executar_etapa
+    resultado = funcao(*args)
+                ^^^^^^^^^^^^^
+  File "/app/tests/test_falhas.py", line 71, in simular_falha
+    raise RuntimeError("Falha para testar preservação")
+RuntimeError: Falha para testar preservação
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | INÍCIO DA EXECUÇÃO DO PIPELINE DATASOLUTIONS
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | ============================================================
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 1/5 - Importação dos dados
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Conclusão: 1/5 - Importação dos dados | Duração: 0.000 segundos
+2026-12-23 22:53:39 | DEBUG | datasolutions.pipeline | Quantidade de registros importados: 2
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 2/5 - Validação da base original
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Conclusão: 2/5 - Validação da base original | Duração: 0.023 segundos
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 3/5 - Tratamento dos dados
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Conclusão: 3/5 - Tratamento dos dados | Duração: 0.014 segundos
+2026-12-23 22:53:39 | DEBUG | datasolutions.pipeline | Registros válidos: 2 | Registros pendentes: 0
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 4/5 - Validação da base tratada
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Conclusão: 4/5 - Validação da base tratada | Duração: 0.006 segundos
+2026-12-23 22:53:39 | DEBUG | datasolutions.pipeline | Registros avaliados: 2 | Aprovados: 2
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Início: 5/5 - Geração do relatório final
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Conclusão: 5/5 - Geração do relatório final | Duração: 0.000 segundos
+2026-12-23 22:53:39 | INFO | datasolutions.pipeline | Pipeline concluído com sucesso | Importados: 2 | Válidos: 2 | Pendentes: 0

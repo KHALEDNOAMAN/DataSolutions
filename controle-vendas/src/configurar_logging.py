@@ -1,17 +1,10 @@
 import logging
-from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-PASTA_OUTPUTS = BASE_DIR / "outputs"
-ARQUIVO_LOG = PASTA_OUTPUTS / "pipeline.log"
+from configuracoes import ARQUIVO_LOG, NIVEL_LOG, OUTPUTS_DIR
 
 
 def configurar_logging():
-    """
-    Configura o registro operacional do pipeline.
-    Os logs são gravados em arquivo e exibidos no terminal.
-    """
-    PASTA_OUTPUTS.mkdir(parents=True, exist_ok=True)
+    OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
 
     logger = logging.getLogger("datasolutions.pipeline")
     logger.setLevel(logging.DEBUG)
@@ -25,15 +18,12 @@ def configurar_logging():
         datefmt="%Y-%m-%d %H:%M:%S"
     )
 
-    arquivo = logging.FileHandler(
-        ARQUIVO_LOG,
-        encoding="utf-8"
-    )
+    arquivo = logging.FileHandler(ARQUIVO_LOG, encoding="utf-8")
     arquivo.setLevel(logging.DEBUG)
     arquivo.setFormatter(formato)
 
     terminal = logging.StreamHandler()
-    terminal.setLevel(logging.INFO)
+    terminal.setLevel(getattr(logging, NIVEL_LOG))
     terminal.setFormatter(formato)
 
     logger.addHandler(arquivo)

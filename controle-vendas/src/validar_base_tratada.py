@@ -1,19 +1,14 @@
 
-from pathlib import Path
 from datetime import datetime
 
 import pandas as pd
 
+from configuracoes import ARQUIVO_TRATADO
+from configuracoes import ARQUIVO_RELATORIO_TRATADO
 
-# Caminhos do projeto
-BASE_DIR = Path(__file__).resolve().parent.parent
 
-ARQUIVO_TRATADO = BASE_DIR / "data" / "vendas_tratadas.csv"
-
-ARQUIVO_RELATORIO = (
-    BASE_DIR / "outputs" / "relatorio_base_tratada.txt"
-)
-
+# Caminhos centralizados no módulo de configurações
+ARQUIVO_RELATORIO = ARQUIVO_RELATORIO_TRATADO
 
 def importar_base_tratada():
     """Carrega a base tratada."""

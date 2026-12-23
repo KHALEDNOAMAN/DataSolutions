@@ -1,6 +1,11 @@
 
 import logging
-from pathlib import Path
+
+from configuracoes import (
+    ARQUIVO_RELATORIO_VALIDACAO as ARQUIVO_RELATORIO_ORIGINAL,
+    ARQUIVO_RELATORIO_AUDITORIA,
+    ARQUIVO_RELATORIO_TRATADO,
+)
 from time import perf_counter
 
 from importar_dados import importar_dados
@@ -19,22 +24,6 @@ from validar_base_tratada import (
 
 from registrar_log import registrar_log
 from configurar_logging import configurar_logging
-
-
-# Caminhos do projeto
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-ARQUIVO_RELATORIO_ORIGINAL = (
-    BASE_DIR / "outputs" / "relatorio_validacao.txt"
-)
-
-ARQUIVO_RELATORIO_AUDITORIA = (
-    BASE_DIR / "outputs" / "relatorio_auditoria.txt"
-)
-
-ARQUIVO_RELATORIO_TRATADO = (
-    BASE_DIR / "outputs" / "relatorio_base_tratada.txt"
-)
 
 
 def executar_etapa(logger, nome, funcao, *args):

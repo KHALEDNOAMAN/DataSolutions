@@ -223,6 +223,23 @@ data/vendas_brutas.csv
 
 Os arquivos gerados são armazenados nas pastas `data/` e `outputs/`.
 
+### 10.1. Configuração por variáveis de ambiente
+
+As configurações do pipeline são centralizadas em `controle-vendas/src/configuracoes.py`.
+
+As variáveis `DATASOLUTIONS_DATA_DIR` e `DATASOLUTIONS_OUTPUTS_DIR` definem os diretórios de entrada e saída. As variáveis `DATASOLUTIONS_INPUT_FILE`, `DATASOLUTIONS_TREATED_FILE`, `DATASOLUTIONS_PENDING_FILE`, `DATASOLUTIONS_VALIDATION_REPORT`, `DATASOLUTIONS_AUDIT_REPORT`, `DATASOLUTIONS_TREATED_REPORT`, `DATASOLUTIONS_HISTORY_FILE` e `DATASOLUTIONS_LOG_FILE` permitem personalizar os caminhos dos arquivos. Caminhos relativos são resolvidos a partir da raiz do projeto.
+
+A variável `DATASOLUTIONS_LOG_LEVEL` aceita `DEBUG`, `INFO`, `WARNING`, `ERROR` e `CRITICAL`. O padrão do terminal é `INFO`; o arquivo de log continua registrando mensagens a partir de `DEBUG`.
+
+Para usar o modelo de configuração no Docker Compose, dentro de `controle-vendas`, copie `.env.example` para `.env` e edite os valores necessários:
+
+```bash
+cp .env.example .env
+docker compose run --rm testes
+```
+
+O arquivo `.env` é local e não deve ser versionado. O modelo `.env.example` permanece no repositório.
+
 ## 11. Testes automatizados
 
 Execute os testes com:
@@ -248,6 +265,15 @@ A suíte contempla testes de:
 ```
 
 Todos os 24 testes foram aprovados nessa execução.
+
+### Resultado da execução de 23/12/2026 — OS #013
+
+```text
+29 passed in 1.38s (execução local)
+29 passed in 1.67s (execução Docker)
+```
+
+Todos os 29 testes foram aprovados nas execuções local e Docker, incluindo os testes de configuração por variáveis de ambiente.
 
 ## 12. Controle de versão e integração contínua
 
@@ -446,6 +472,23 @@ data/vendas_brutas.csv
 
 Generated files are stored in the `data/` and `outputs/` directories.
 
+### 10.1. Environment Variable Configuration
+
+Pipeline settings are centralized in `controle-vendas/src/configuracoes.py`.
+
+`DATASOLUTIONS_DATA_DIR` and `DATASOLUTIONS_OUTPUTS_DIR` define the input and output directories. The variables `DATASOLUTIONS_INPUT_FILE`, `DATASOLUTIONS_TREATED_FILE`, `DATASOLUTIONS_PENDING_FILE`, `DATASOLUTIONS_VALIDATION_REPORT`, `DATASOLUTIONS_AUDIT_REPORT`, `DATASOLUTIONS_TREATED_REPORT`, `DATASOLUTIONS_HISTORY_FILE`, and `DATASOLUTIONS_LOG_FILE` allow individual file paths to be customized. Relative paths are resolved from the project root.
+
+`DATASOLUTIONS_LOG_LEVEL` accepts `DEBUG`, `INFO`, `WARNING`, `ERROR`, and `CRITICAL`. The default terminal level is `INFO`; the log file continues recording messages from `DEBUG`.
+
+To use the Docker Compose configuration template, go to `controle-vendas`, copy `.env.example` to `.env`, and edit the required values:
+
+```bash
+cp .env.example .env
+docker compose run --rm testes
+```
+
+The `.env` file is local and should not be versioned. The `.env.example` template remains in the repository.
+
 ## 11. Automated Tests
 
 Run the test suite with:
@@ -471,6 +514,15 @@ The test suite covers:
 ```
 
 All 24 tests passed in that execution.
+
+### Test execution result — December 23, 2026 — OS #013
+
+```text
+29 passed in 1.38s (local execution)
+29 passed in 1.67s (Docker execution)
+```
+
+All 29 tests passed in both local and Docker executions, including the environment variable configuration tests.
 
 ## 12. Version Control and Continuous Integration
 

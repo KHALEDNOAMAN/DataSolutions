@@ -16,3 +16,6 @@ htmlcov/
 
 # Ambiente e configurações locais
 .env
+
+# Modelo de configuração versionável
+!.env.example

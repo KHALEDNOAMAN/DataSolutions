@@ -1,18 +1,12 @@
 
 import csv
 from datetime import datetime
-from pathlib import Path
+
+from configuracoes import OUTPUTS_DIR, ARQUIVO_HISTORICO
 
 
-# Caminhos do projeto
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-PASTA_OUTPUTS = BASE_DIR / "outputs"
-
-ARQUIVO_HISTORICO = (
-    PASTA_OUTPUTS / "historico_execucoes.csv"
-)
-
+# Caminhos centralizados no módulo de configurações
+PASTA_OUTPUTS = OUTPUTS_DIR
 
 # Estrutura das colunas
 CAMPOS = [

@@ -1,15 +1,14 @@
 
-from pathlib import Path
 from datetime import datetime
 
 import pandas as pd
 
 from importar_dados import importar_dados
 from validar_dados import validar_dados
+from configuracoes import ARQUIVO_RELATORIO_VALIDACAO
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-ARQUIVO_RELATORIO = BASE_DIR / "outputs" / "relatorio_validacao.txt"
+ARQUIVO_RELATORIO = ARQUIVO_RELATORIO_VALIDACAO
 
 
 def ids_dos_registros(df, mascara):
